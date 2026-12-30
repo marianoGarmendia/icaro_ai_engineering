@@ -5,6 +5,8 @@ Notebook de la clase:
 - `7_LangGraph.ipynb`: un procesador de reclamos construido con `StateGraph`. Cubre state y reducers, ruteo condicional, persistencia (memoria y SQLite), `RetryPolicy` y fallbacks, human-in-the-loop con `interrupt()`, y un subgraph con nodos en paralelo.
 - `visualizar.py`: el mismo helper de la clase 6 para dibujar grafos (`mostrar_grafo`). Usa mermaid.ink, así que necesita internet.
 
+> **Ojo con los datos:** los diagramas se dibujan en mermaid.ink, un servicio público. `mostrar_camino` y `amostrar_camino` le envían, con la vista por defecto, fragmentos de los mensajes, de los argumentos de las tools y de las respuestas. No los uses con datos reales; para ver el recorrido sin enviar nada afuera, pasá `vista="texto"`.
+
 ## Requisitos
 
 - Python 3.11 o superior (recomendado 3.12)

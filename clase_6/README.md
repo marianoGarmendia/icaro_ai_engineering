@@ -6,6 +6,8 @@ Notebooks de la clase:
 - `6b_LangGraph_StateGraph.ipynb`: el agente por dentro. Un grafo mínimo sin LLM y el mismo agente ReAct armado a mano con `StateGraph`, nodos, edges y edges condicionales.
 - `visualizar.py`: funciones para dibujar grafos de LangGraph (`mostrar_grafo`) y el recorrido de una ejecución (`mostrar_camino`, `amostrar_camino`).
 
+> **Ojo con los datos:** los diagramas se dibujan en mermaid.ink, un servicio público. `mostrar_camino` y `amostrar_camino` le envían, con la vista por defecto, fragmentos de los mensajes, de los argumentos de las tools y de las respuestas. No los uses con datos reales; para ver el recorrido sin enviar nada afuera, pasá `vista="texto"`.
+
 ## Requisitos
 
 - Python 3.11 o superior (recomendado 3.12)
